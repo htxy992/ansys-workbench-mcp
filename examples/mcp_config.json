@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ansys-workbench": {
+      "command": "C:\\Users\\YOUR_NAME\\ansys-workbench-mcp\\.venv\\Scripts\\ansys-workbench-mcp.exe",
+      "env": {
+        "ANSYS_MCP_VERSION": "261",
+        "ANSYS_MCP_SHOW_GUI": "0"
+      }
+    }
+  }
+}
